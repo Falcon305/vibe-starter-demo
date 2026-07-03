@@ -1,0 +1,73 @@
+{
+  "modules": [
+    {
+      "name": "auth-better-auth",
+      "version": "0.1.0",
+      "files": [
+        "app/api/auth/[...all]/route.ts",
+        "lib/auth/client-plugins/index.ts",
+        "lib/auth/client.ts",
+        "lib/auth/guard.ts",
+        "lib/auth/index.ts",
+        "lib/auth/plugins/index.ts",
+        "lib/auth/social/index.ts",
+        "lib/db/schema/auth.ts"
+      ],
+      "installedAt": "2026-07-03T17:34:27.886Z"
+    },
+    {
+      "name": "contact-form",
+      "version": "0.1.0",
+      "files": [
+        "app/contact/actions.ts",
+        "app/contact/page.tsx",
+        "components/contact/contact-form.tsx"
+      ],
+      "installedAt": "2026-07-03T17:34:27.890Z"
+    },
+    {
+      "name": "dashboard",
+      "version": "0.1.0",
+      "files": [
+        "app/dashboard/page.tsx",
+        "app/sign-in/page.tsx",
+        "app/sign-up/page.tsx",
+        "components/auth/sign-in-form.tsx",
+        "components/auth/sign-up-form.tsx",
+        "components/dashboard/sign-out-button.tsx"
+      ],
+      "installedAt": "2026-07-03T17:34:27.887Z"
+    },
+    {
+      "name": "db-drizzle-neon",
+      "version": "0.1.0",
+      "files": [
+        "docker-compose.yml",
+        "drizzle.config.ts",
+        "lib/db/index.ts",
+        "lib/db/schema/app.ts"
+      ],
+      "installedAt": "2026-07-03T17:34:27.883Z"
+    },
+    {
+      "name": "email-resend",
+      "version": "0.1.0",
+      "files": [
+        "lib/email/client.ts"
+      ],
+      "installedAt": "2026-07-03T17:34:27.888Z"
+    },
+    {
+      "name": "payments-stripe",
+      "version": "0.1.0",
+      "files": [
+        "app/api/webhooks/stripe/route.ts",
+        "components/billing/billing-buttons.tsx",
+        "lib/db/schema/billing.ts",
+        "lib/stripe/actions.ts",
+        "lib/stripe/client.ts"
+      ],
+      "installedAt": "2026-07-03T17:34:27.889Z"
+    }
+  ]
+}
